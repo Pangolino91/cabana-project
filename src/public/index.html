@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azure Cove Resort</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">AZURE COVE RESORT</p>
+        <h1>Find your poolside escape</h1>
+        <p class="subtitle">
+          Choose an available cabana, then confirm it with your room number.
+        </p>
+      </header>
+      <section class="map-card" aria-label="Interactive resort map">
+        <div class="map-heading">
+          <h2>Resort map</h2>
+          <p id="availability" aria-live="polite"></p>
+        </div>
+        <div id="map" class="map" role="grid" aria-label="Resort layout"></div>
+        <div class="legend" aria-label="Map legend">
+          <span><i class="legend-cabana"></i>Available cabana</span
+          ><span><i class="legend-booked"></i>Booked cabana</span
+          ><span><i class="legend-pool"></i>Pool</span
+          ><span><i class="legend-chalet"></i>Chalet</span
+          ><span><i class="legend-path"></i>Path</span>
+        </div>
+      </section>
+    </main>
+    <dialog id="booking-dialog" aria-labelledby="dialog-title">
+      <form id="booking-form">
+        <button class="close" type="button" aria-label="Close booking form">
+          ×
+        </button>
+        <p class="eyebrow">CABANA RESERVATION</p>
+        <h2 id="dialog-title">Book your cabana</h2>
+        <p id="cabana-label"></p>
+        <label
+          >Room number<input id="room" name="room" autocomplete="off" required
+        /></label>
+        <label
+          >Guest name<input
+            id="guest-name"
+            name="guestName"
+            autocomplete="name"
+            required
+        /></label>
+        <p id="form-message" role="alert"></p>
+        <button class="submit" type="submit">Confirm booking</button>
+      </form>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

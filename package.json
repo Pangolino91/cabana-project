@@ -1,0 +1,21 @@
+{
+  "name": "resort-map-code-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "test": "npm run build && node dist/test/run.js",
+    "test:e2e": "npm run build && node dist/test/e2e.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.10.2",
+    "supertest": "^7.0.0",
+    "typescript": "^5.7.2"
+  }
+}
